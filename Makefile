@@ -5,7 +5,7 @@
 ## Makefile
 ##
 
-SRC	=	my_putchar.c
+SRC	=	my_putchar.c	\
 		my_putstr.c	\
 		get_width.c	\
 		get_height.c	\
@@ -13,7 +13,7 @@ SRC	=	my_putchar.c
 
 OBJ    =    $(SRC:.c=.o)
 
-NAME    =    libmy.a
+NAME    =    rush3
 
 all:    $(NAME)
 
